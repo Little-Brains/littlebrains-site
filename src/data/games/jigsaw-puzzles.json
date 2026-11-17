@@ -117,7 +117,7 @@
       "id": "ask-to-buy",
       "group": "Buying and restoring",
       "q": "Does it work with Ask to Buy and Family Sharing?",
-      "a": "Yes. With Ask to Buy, the request goes to the family organiser and the unlock appears once it's approved. If Family Sharing is on for purchases, the unlock is shared with your family group."
+      "a": "Ask to Buy works: the request goes to the family organiser and the unlock appears once it's approved. The unlock isn't shared through Family Sharing at the moment. It belongs to the Apple Account that bought it, and Restore purchase brings it back on any device signed in to that account."
     },
     {
       "id": "refund",

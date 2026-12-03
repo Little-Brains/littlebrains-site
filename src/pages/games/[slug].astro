@@ -60,7 +60,7 @@ const shortcuts = [2, 4, 12, 24, 48, 100];
       <div>
         <p class="eyebrow">Try it</p>
         <h2 id="recut-title">Pick any number.</h2>
-        <p class="muted" style="margin-top:16px">Most jigsaw apps offer a few set sizes. {game.name} cuts the picture into exactly the number you choose, from 2 to 100, with real interlocking pieces. Awkward numbers like 7, 13 and 97 work too.</p>
+        <p class="muted" style="margin-top:16px">Most jigsaw apps offer a few set sizes. {game.name} cuts each puzzle into exactly the number you choose, from 2 to 100, with real interlocking pieces. Awkward numbers like 7, 13 and 97 work too.</p>
         <p aria-live="polite" style="margin:20px 0 0">
           <output id="recut-count" class="count" for="recut-range">24</output>
           <span class="count-label">pieces</span>
@@ -72,7 +72,7 @@ const shortcuts = [2, 4, 12, 24, 48, 100];
           {shortcuts.map((n) => <button type="button" class="chip" data-n={n} aria-pressed={n === 24 ? 'true' : 'false'}>{n}</button>)}
         </div>
         <button type="button" class="btn btn-line" id="recut-again">Cut it again</button>
-        <p class="muted" style="font-size:15px; margin-top:16px">A preview of how the picture is cut. In the game, every piece snaps only to its real neighbours.</p>
+        <p class="muted" style="font-size:15px; margin-top:16px">A preview of how a puzzle is cut. In the game, every piece snaps only to its real neighbours.</p>
       </div>
     </div>
   </section>
@@ -82,7 +82,7 @@ const shortcuts = [2, 4, 12, 24, 48, 100];
       <div class="wrap">
         <div class="section-head">
           <p class="eyebrow">How it plays</p>
-          <h2 id="how-title">Picture, pieces, play.</h2>
+          <h2 id="how-title">Puzzle, pieces, play.</h2>
         </div>
         <ol class="steps">
           {game.steps.map((s) => <li><h3>{s.title}</h3><p class="muted" style="margin:10px 0 0">{s.text}</p></li>)}

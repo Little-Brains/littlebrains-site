@@ -21,7 +21,7 @@ export const site = {
   // Optional App Store campaign provider token (the pt= value).
   appStoreProviderToken: '',
 
-  legalUpdated: '17 November 2026',
+  legalUpdated: '3 December 2026',
   founded: 2026,
 };
 

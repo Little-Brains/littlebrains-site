@@ -5,8 +5,8 @@
   "name": "Jigsaw Puzzles",
   "storeName": "Little Brains: Jigsaw Puzzles",
   "tagline": "From 2 pieces to 100, and every number in between.",
-  "summary": "Pick a picture, choose any number of pieces from 2 to 100, and get a proper interlocking jigsaw, cut fresh every time.",
-  "ages": "3+",
+  "summary": "Pick a puzzle, choose any number of pieces from 2 to 100, and get a proper interlocking jigsaw, cut fresh every time.",
+  "ages": "2+",
   "accent": "#E4644A",
   "accentDeep": "#B8432B",
   "roundel": { "big": "2–100", "small": "pieces" },
@@ -18,23 +18,23 @@
   "bundleId": "co.littlebrains.jigsaw",
   "priceLine": "Free to try · One-time unlock · No ads",
   "steps": [
-    { "title": "Pick a picture", "text": "Every picture is made for this game. A few are free; the rest come with the one-time unlock." },
+    { "title": "Pick a puzzle", "text": "There are 50 puzzles in 6 collections, all made for this game. Six are free; the rest come with the one-time unlock." },
     { "title": "Choose your pieces", "text": "Slide to any number from 2 to 100, or tap a shortcut. Two pieces for a first puzzle, 100 for a proper challenge." },
-    { "title": "Play, then cut it again", "text": "Pieces snap to their real neighbours. Finish, and the same picture can be cut into a brand-new puzzle." }
+    { "title": "Play, then cut it again", "text": "Pieces snap to their real neighbours. Finish, and the same puzzle can be cut again in a brand-new way." }
   ],
   "helpers": [
-    "Picture guide on the board",
+    "Faint guide on the board",
     "Piece outlines",
     "Edge pieces first",
     "Snap pieces into place",
     "Return pieces that don't fit",
-    "Peek at the picture"
+    "Peek at the finished puzzle"
   ],
   "facts": [
     { "label": "Pieces", "value": "Any number, 2 to 100" },
-    { "label": "Ages", "value": "3 and up" },
+    { "label": "Ages", "value": "2 and up" },
     { "label": "Devices", "value": "iPhone and iPad, iOS 17 or later" },
-    { "label": "Price", "value": "Free with a few pictures; a one-time in-app purchase unlocks the rest" },
+    { "label": "Price", "value": "Free with 6 puzzles; a one-time in-app purchase unlocks the other 44" },
     { "label": "Subscription", "value": "None" },
     { "label": "Ads", "value": "None" },
     { "label": "Tracking", "value": "None. The app has no network code at all" },
@@ -47,7 +47,7 @@
   "accessibility": "Menus and buttons work with VoiceOver, and the game respects Reduce Motion. Dragging pieces isn't yet possible with VoiceOver, text sizes are fixed, and the app is light mode only. We're working on it.",
   "privacy": {
     "stored": [
-      "Your puzzle in progress: the picture, the piece count, a number that recreates the cut, and where the pieces are",
+      "Your puzzle in progress: which puzzle it is, the piece count, a number that recreates the cut, and where the pieces are",
       "Finished puzzles, so the library can show what's been completed",
       "Settings chosen in the grown-ups' area, such as sounds and helpers",
       "Whether the full library has been unlocked (Apple's StoreKit keeps the purchase record)"
@@ -63,7 +63,7 @@
       "id": "getting-started",
       "group": "Getting started",
       "q": "How do I start a puzzle?",
-      "a": "Open the app, tap a picture, choose the number of pieces with the slider or a shortcut, and tap Play. There's no sign-up and nothing to set up first."
+      "a": "Open the app, tap a puzzle, choose the number of pieces with the slider or a shortcut, and tap Play. There's no sign-up and nothing to set up first."
     },
     {
       "id": "piece-count",
@@ -75,13 +75,13 @@
       "id": "too-hard",
       "group": "Playing",
       "q": "It's too hard (or too easy). What can we change?",
-      "a": "Change the piece count first: it's the biggest lever. Then, in the grown-ups' area, switch on helpers such as the picture guide, piece outlines, edge pieces first, snap into place and return pieces that don't fit."
+      "a": "Change the piece count first: it's the biggest lever. Then, in the grown-ups' area, switch on helpers such as the faint guide on the board, piece outlines, edge pieces first, snap into place and return pieces that don't fit."
     },
     {
       "id": "tray",
       "group": "Playing",
       "q": "Where are the rest of the pieces?",
-      "a": "On bigger puzzles (over 24 pieces on iPhone, over 40 on iPad) loose pieces wait in a tray. Tap or drag a piece out of the tray; drag it back to return it."
+      "a": "On iPhone, puzzles with more than 6 pieces keep their pieces in a tray so the board can fill the screen. On iPad the tray appears on puzzles over 40 pieces. Drag a piece up out of the tray to play it, and swipe the tray sideways to see the rest. Drag a piece back down to return it."
     },
     {
       "id": "zoom",
@@ -105,7 +105,7 @@
       "id": "whats-free",
       "group": "Buying and restoring",
       "q": "What's free, and what does the unlock cost?",
-      "a": "The game and a few pictures are free. One in-app purchase, bought once, unlocks every other picture. It isn't a subscription. The price is shown on the App Store in your currency before you buy. Everything the unlock includes stays unlocked in future updates. If we add new features later, some may cost extra, but that will always be clearly marked and your choice."
+      "a": "The game and 6 puzzles are free, one from each collection. One in-app purchase, bought once, unlocks the other 44. It isn't a subscription. The price is shown on the App Store in your currency before you buy. Everything the unlock includes stays unlocked in future updates. If we add new features later, some may cost extra, but that will always be clearly marked and your choice."
     },
     {
       "id": "restore",

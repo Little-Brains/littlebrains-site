@@ -72,7 +72,7 @@ const shortcuts = [2, 4, 12, 24, 48, 100];
           {shortcuts.map((n) => <button type="button" class="chip" data-n={n} aria-pressed={n === 24 ? 'true' : 'false'}>{n}</button>)}
         </div>
         <button type="button" class="btn btn-line" id="recut-again">Cut it again</button>
-        <p class="muted" style="font-size:15px; margin-top:16px">A preview of how a puzzle is cut. In the game, every piece snaps only to its real neighbours.</p>
+        <p class="muted" style="font-size:15px; margin-top:16px">A preview of how a puzzle is cut. In the game, each piece clicks into place only where it belongs.</p>
       </div>
     </div>
   </section>
@@ -89,7 +89,7 @@ const shortcuts = [2, 4, 12, 24, 48, 100];
         </ol>
         {game.helpers && (
           <>
-            <h3 style="margin-top:44px">Helpers grown-ups can switch on</h3>
+            <h3 style="margin-top:44px">Extra help grown-ups can switch on</h3>
             <ul class="helpers">{game.helpers.map((h) => <li>{h}</li>)}</ul>
           </>
         )}

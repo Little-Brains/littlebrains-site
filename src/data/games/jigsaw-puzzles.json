@@ -5,7 +5,7 @@
   "name": "Jigsaw Puzzles",
   "storeName": "Little Brains: Jigsaw Puzzles",
   "tagline": "From 2 pieces to 100, and every number in between.",
-  "summary": "Pick a puzzle, choose any number of pieces from 2 to 100, and get a proper interlocking jigsaw, cut fresh every time.",
+  "summary": "Pick a puzzle, choose any number of pieces from 2 to 100, and get a proper interlocking jigsaw with a new cut every time.",
   "ages": "2+",
   "accent": "#E4644A",
   "accentDeep": "#B8432B",
@@ -20,7 +20,7 @@
   "steps": [
     { "title": "Pick a puzzle", "text": "There are 50 puzzles in 6 collections, all made for this game. Six are free; the rest come with the one-time unlock." },
     { "title": "Choose your pieces", "text": "Slide to any number from 2 to 100, or tap a shortcut. Two pieces for a first puzzle, 100 for a proper challenge." },
-    { "title": "Play, then cut it again", "text": "Pieces snap to their real neighbours. Finish, and the same puzzle can be cut again in a brand-new way." }
+    { "title": "Play, then cut it again", "text": "Drag a piece close to where it belongs and it clicks into place. Finish, and the same puzzle can be cut again in a brand-new way." }
   ],
   "helpers": [
     "Faint guide on the board",
@@ -49,7 +49,7 @@
     "stored": [
       "Your puzzle in progress: which puzzle it is, the piece count, a number that recreates the cut, and where the pieces are",
       "Finished puzzles, so the library can show what's been completed",
-      "Settings chosen in the grown-ups' area, such as sounds and helpers",
+      "Settings chosen in the grown-ups' area, such as sounds and extra help",
       "Whether the full library has been unlocked (Apple's StoreKit keeps the purchase record)"
     ],
     "notes": [
@@ -75,7 +75,7 @@
       "id": "too-hard",
       "group": "Playing",
       "q": "It's too hard (or too easy). What can we change?",
-      "a": "Change the piece count first: it's the biggest lever. Then, in the grown-ups' area, switch on helpers such as the faint guide on the board, piece outlines, edge pieces first, snap into place and return pieces that don't fit."
+      "a": "Change the piece count first: it's the biggest lever. Then, in the grown-ups' area, switch on extra help such as the faint guide on the board, piece outlines, edge pieces first, snap into place and return pieces that don't fit."
     },
     {
       "id": "tray",
